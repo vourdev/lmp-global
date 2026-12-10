@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+  workflow_dispatch:
 
 jobs:
   web-deploy:
@@ -40,7 +41,7 @@ jobs:
     - name: Install PHP and Composer
       uses: shivammathur/setup-php@v2
       with:
-        php-version: '8.4'
+        php-version: '8.2'
         tools: 'composer'
 
     # 6. Cache Composer dependencies
@@ -67,5 +68,7 @@ jobs:
         exclude: |
           **/.git*
           **/.git*/**
+          **/.env
+          **/.env.*
+          **/storage/**
           **/node_modules/**
-          **/vendor/**
