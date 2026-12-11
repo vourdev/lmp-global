@@ -1,0 +1,657 @@
+{
+  "public/images/5tier-digital-twin.jpg": {
+    "file": "assets/5tier-digital-twin-CZFVY14Y.jpg",
+    "src": "public/images/5tier-digital-twin.jpg"
+  },
+  "public/images/cert-epi.png": {
+    "file": "assets/cert-epi-tMLNzUSo.png",
+    "src": "public/images/cert-epi.png"
+  },
+  "public/images/cert-tia2.png": {
+    "file": "assets/cert-tia2-DtKrYVjv.png",
+    "src": "public/images/cert-tia2.png"
+  },
+  "public/images/chiller-plant.png": {
+    "file": "assets/chiller-plant-DhJRz5E_.png",
+    "src": "public/images/chiller-plant.png"
+  },
+  "public/images/containment.png": {
+    "file": "assets/containment-C9lcoiV0.png",
+    "src": "public/images/containment.png"
+  },
+  "public/images/containment2.png": {
+    "file": "assets/containment2-Ckc4cOe5.png",
+    "src": "public/images/containment2.png"
+  },
+  "public/images/containment3.png": {
+    "file": "assets/containment3-CEHWiAPZ.png",
+    "src": "public/images/containment3.png"
+  },
+  "public/images/csr/csr-1.jpeg": {
+    "file": "assets/csr-1-CCLUHY1g.jpeg",
+    "src": "public/images/csr/csr-1.jpeg"
+  },
+  "public/images/csr/csr-2.jpeg": {
+    "file": "assets/csr-2-w-rGsoRU.jpeg",
+    "src": "public/images/csr/csr-2.jpeg"
+  },
+  "public/images/csr/csr-3.jpeg": {
+    "file": "assets/csr-3-D5yfQept.jpeg",
+    "src": "public/images/csr/csr-3.jpeg"
+  },
+  "public/images/csr/csr.png": {
+    "file": "assets/csr-CMk63dW_.png",
+    "src": "public/images/csr/csr.png"
+  },
+  "public/images/data-hall.png": {
+    "file": "assets/data-hall-COVKH0NK.png",
+    "src": "public/images/data-hall.png"
+  },
+  "public/images/dc-verse-1.png": {
+    "file": "assets/dc-verse-1-BQJPv6F2.png",
+    "src": "public/images/dc-verse-1.png"
+  },
+  "public/images/dc-verse-2.png": {
+    "file": "assets/dc-verse-2-DN08IHFO.png",
+    "src": "public/images/dc-verse-2.png"
+  },
+  "public/images/dc-verse-3.png": {
+    "file": "assets/dc-verse-3-A7C88Cex.png",
+    "src": "public/images/dc-verse-3.png"
+  },
+  "public/images/dc-verse-4.png": {
+    "file": "assets/dc-verse-4-BZs17AXz.png",
+    "src": "public/images/dc-verse-4.png"
+  },
+  "public/images/dcim/awards1.png": {
+    "file": "assets/awards1-DsiwiXxK.png",
+    "src": "public/images/dcim/awards1.png"
+  },
+  "public/images/dcim/awards2.png": {
+    "file": "assets/awards2-DELXdPf0.png",
+    "src": "public/images/dcim/awards2.png"
+  },
+  "public/images/dcim/awards3.png": {
+    "file": "assets/awards3-BdReAu0l.png",
+    "src": "public/images/dcim/awards3.png"
+  },
+  "public/images/dcim/awards4.png": {
+    "file": "assets/awards4-ini2_06I.png",
+    "src": "public/images/dcim/awards4.png"
+  },
+  "public/images/dcim/awards5.png": {
+    "file": "assets/awards5-C1JSh93g.png",
+    "src": "public/images/dcim/awards5.png"
+  },
+  "public/images/dcim/awards6.png": {
+    "file": "assets/awards6-NTORl9-u.png",
+    "src": "public/images/dcim/awards6.png"
+  },
+  "public/images/dcim/awards7.png": {
+    "file": "assets/awards7-BF8mMRiR.png",
+    "src": "public/images/dcim/awards7.png"
+  },
+  "public/images/dcim/dcim-rack-server.png": {
+    "file": "assets/dcim-rack-server-CA7QRd1H.png",
+    "src": "public/images/dcim/dcim-rack-server.png"
+  },
+  "public/images/dcim/dcim1.jpeg": {
+    "file": "assets/dcim1-BjjdV6qy.jpeg",
+    "src": "public/images/dcim/dcim1.jpeg"
+  },
+  "public/images/dcim/dcim2.jpeg": {
+    "file": "assets/dcim2-Wqbwf9PI.jpeg",
+    "src": "public/images/dcim/dcim2.jpeg"
+  },
+  "public/images/dcim/dcim3.jpeg": {
+    "file": "assets/dcim3-DOrAueoi.jpeg",
+    "src": "public/images/dcim/dcim3.jpeg"
+  },
+  "public/images/dcim/dcim4.jpeg": {
+    "file": "assets/dcim4-BitHfl-J.jpeg",
+    "src": "public/images/dcim/dcim4.jpeg"
+  },
+  "public/images/digital-twin.png": {
+    "file": "assets/digital-twin-BxjZL7FK.png",
+    "src": "public/images/digital-twin.png"
+  },
+  "public/images/directors/erlangga.png": {
+    "file": "assets/erlangga-t2AWgpaj.png",
+    "src": "public/images/directors/erlangga.png"
+  },
+  "public/images/directors/teguh.png": {
+    "file": "assets/teguh-8QS8l2W2.png",
+    "src": "public/images/directors/teguh.png"
+  },
+  "public/images/directors/widjatmoko.png": {
+    "file": "assets/widjatmoko-DPKCRDPI.png",
+    "src": "public/images/directors/widjatmoko.png"
+  },
+  "public/images/edge-dc/tkdn1.webp": {
+    "file": "assets/tkdn1-D0O_uVKD.webp",
+    "src": "public/images/edge-dc/tkdn1.webp"
+  },
+  "public/images/edge-dc/tkdn2.webp": {
+    "file": "assets/tkdn2-NzRncINO.webp",
+    "src": "public/images/edge-dc/tkdn2.webp"
+  },
+  "public/images/edge-dc/tkdn3.webp": {
+    "file": "assets/tkdn3-DZ4VLlyP.webp",
+    "src": "public/images/edge-dc/tkdn3.webp"
+  },
+  "public/images/edge-dc/tkdn4.webp": {
+    "file": "assets/tkdn4-BQqhaU9v.webp",
+    "src": "public/images/edge-dc/tkdn4.webp"
+  },
+  "public/images/edge-dc/tkdn5.webp": {
+    "file": "assets/tkdn5-CBXD_Ozs.webp",
+    "src": "public/images/edge-dc/tkdn5.webp"
+  },
+  "public/images/edge-dc/tkdndetail1.webp": {
+    "file": "assets/tkdndetail1-8kCEi_F2.webp",
+    "src": "public/images/edge-dc/tkdndetail1.webp"
+  },
+  "public/images/feature-section-image.png": {
+    "file": "assets/feature-section-image-GpY93wSM.png",
+    "src": "public/images/feature-section-image.png"
+  },
+  "public/images/icons/ic-atom.png": {
+    "file": "assets/ic-atom-BJhlq5Pq.png",
+    "src": "public/images/icons/ic-atom.png"
+  },
+  "public/images/icons/ic-banpu.png": {
+    "file": "assets/ic-banpu-CcS3CR4d.png",
+    "src": "public/images/icons/ic-banpu.png"
+  },
+  "public/images/icons/ic-bjb.png": {
+    "file": "assets/ic-bjb-Bntf51f1.png",
+    "src": "public/images/icons/ic-bjb.png"
+  },
+  "public/images/icons/ic-bri.png": {
+    "file": "assets/ic-bri-mg-P6mHM.png",
+    "src": "public/images/icons/ic-bri.png"
+  },
+  "public/images/icons/ic-bukopin.png": {
+    "file": "assets/ic-bukopin-Co7AoTFf.png",
+    "src": "public/images/icons/ic-bukopin.png"
+  },
+  "public/images/icons/ic-delivery.png": {
+    "file": "assets/ic-delivery-CjJ4KKeA.png",
+    "src": "public/images/icons/ic-delivery.png"
+  },
+  "public/images/icons/ic-freeport.png": {
+    "file": "assets/ic-freeport-D4oQ0Uck.png",
+    "src": "public/images/icons/ic-freeport.png"
+  },
+  "public/images/icons/ic-garuda.png": {
+    "file": "assets/ic-garuda-D51Ip2vP.png",
+    "src": "public/images/icons/ic-garuda.png"
+  },
+  "public/images/icons/ic-gpk.png": {
+    "file": "assets/ic-gpk-DqIt45qd.png",
+    "src": "public/images/icons/ic-gpk.png"
+  },
+  "public/images/icons/ic-indosat.png": {
+    "file": "assets/ic-indosat-Wg8eJJ--.png",
+    "src": "public/images/icons/ic-indosat.png"
+  },
+  "public/images/icons/ic-itm.png": {
+    "file": "assets/ic-itm-D7l9RAYs.png",
+    "src": "public/images/icons/ic-itm.png"
+  },
+  "public/images/icons/ic-keuangan.png": {
+    "file": "assets/ic-keuangan-CVKVsKOh.png",
+    "src": "public/images/icons/ic-keuangan.png"
+  },
+  "public/images/icons/ic-kominfo.png": {
+    "file": "assets/ic-kominfo-DJ3hTM-K.png",
+    "src": "public/images/icons/ic-kominfo.png"
+  },
+  "public/images/icons/ic-len.png": {
+    "file": "assets/ic-len-B0eaQI2M.png",
+    "src": "public/images/icons/ic-len.png"
+  },
+  "public/images/icons/ic-marga.png": {
+    "file": "assets/ic-marga-D7Y6WvQo.png",
+    "src": "public/images/icons/ic-marga.png"
+  },
+  "public/images/icons/ic-npr.png": {
+    "file": "assets/ic-npr-VkJBZqNp.png",
+    "src": "public/images/icons/ic-npr.png"
+  },
+  "public/images/icons/ic-pegadaian.png": {
+    "file": "assets/ic-pegadaian-xBS3KaPv.png",
+    "src": "public/images/icons/ic-pegadaian.png"
+  },
+  "public/images/icons/ic-pertanian.png": {
+    "file": "assets/ic-pertanian-DY0Han0b.png",
+    "src": "public/images/icons/ic-pertanian.png"
+  },
+  "public/images/icons/ic-peruri.png": {
+    "file": "assets/ic-peruri-C230jwFw.png",
+    "src": "public/images/icons/ic-peruri.png"
+  },
+  "public/images/icons/ic-pre-order.png": {
+    "file": "assets/ic-pre-order-CuXs4xtb.png",
+    "src": "public/images/icons/ic-pre-order.png"
+  },
+  "public/images/icons/ic-production.png": {
+    "file": "assets/ic-production-BKEWRxEr.png",
+    "src": "public/images/icons/ic-production.png"
+  },
+  "public/images/icons/ic-psn.png": {
+    "file": "assets/ic-psn-_KmZb7u3.png",
+    "src": "public/images/icons/ic-psn.png"
+  },
+  "public/images/icons/ic-quality-control.png": {
+    "file": "assets/ic-quality-control-aYyzjCjB.png",
+    "src": "public/images/icons/ic-quality-control.png"
+  },
+  "public/images/icons/ic-sig.png": {
+    "file": "assets/ic-sig-Drq9k0kl.png",
+    "src": "public/images/icons/ic-sig.png"
+  },
+  "public/images/icons/ic-tcm.png": {
+    "file": "assets/ic-tcm-DcVVtDj2.png",
+    "src": "public/images/icons/ic-tcm.png"
+  },
+  "public/images/icons/ic-telkomakses.png": {
+    "file": "assets/ic-telkomakses-DhSyngMt.png",
+    "src": "public/images/icons/ic-telkomakses.png"
+  },
+  "public/images/icons/ic-telkomsel.png": {
+    "file": "assets/ic-telkomsel-CVGNjx87.png",
+    "src": "public/images/icons/ic-telkomsel.png"
+  },
+  "public/images/icons/ic-telkomsigma.png": {
+    "file": "assets/ic-telkomsigma-CdD_BYpc.png",
+    "src": "public/images/icons/ic-telkomsigma.png"
+  },
+  "public/images/icons/ic-testing.png": {
+    "file": "assets/ic-testing-BRqyquZw.png",
+    "src": "public/images/icons/ic-testing.png"
+  },
+  "public/images/icons/ic-trust.png": {
+    "file": "assets/ic-trust-DCjjNNVB.png",
+    "src": "public/images/icons/ic-trust.png"
+  },
+  "public/images/icons/ic-wir.png": {
+    "file": "assets/ic-wir-BGHyB8-D.png",
+    "src": "public/images/icons/ic-wir.png"
+  },
+  "public/images/kyros-mirae/bdx.png": {
+    "file": "assets/bdx-DCTd21F_.png",
+    "src": "public/images/kyros-mirae/bdx.png"
+  },
+  "public/images/kyros-mirae/equinix.png": {
+    "file": "assets/equinix-DArWQ0Qh.png",
+    "src": "public/images/kyros-mirae/equinix.png"
+  },
+  "public/images/kyros-mirae/iron-montain.png": {
+    "file": "assets/iron-montain-gP1mu-db.png",
+    "src": "public/images/kyros-mirae/iron-montain.png"
+  },
+  "public/images/learning-center/connectivity.png": {
+    "file": "assets/connectivity-H2mITKEQ.png",
+    "src": "public/images/learning-center/connectivity.png"
+  },
+  "public/images/learning-center/designengineering.jpeg": {
+    "file": "assets/designengineering-Co2GPjOE.jpeg",
+    "src": "public/images/learning-center/designengineering.jpeg"
+  },
+  "public/images/learning-center/hvac.png": {
+    "file": "assets/hvac-tx8sPcFr.png",
+    "src": "public/images/learning-center/hvac.png"
+  },
+  "public/images/lmp_networks.png": {
+    "file": "assets/logo_lmp-xK52WMGk.png",
+    "src": "public/images/lmp_networks.png"
+  },
+  "public/images/lmp_pac1.png": {
+    "file": "assets/lmp_pac1-6LXcJ6Sh.png",
+    "src": "public/images/lmp_pac1.png"
+  },
+  "public/images/lmp_pac2.png": {
+    "file": "assets/lmp_pac2-BuTlZ1GK.png",
+    "src": "public/images/lmp_pac2.png"
+  },
+  "public/images/logo/edge-dc.png": {
+    "file": "assets/edge-dc-Dzxy5GO6.png",
+    "src": "public/images/logo/edge-dc.png"
+  },
+  "public/images/logo/edge-x.png": {
+    "file": "assets/edge-x-BlgSNx_9.png",
+    "src": "public/images/logo/edge-x.png"
+  },
+  "public/images/logo/kyros-mirae.png": {
+    "file": "assets/kyros-mirae-CWt0UKsN.png",
+    "src": "public/images/logo/kyros-mirae.png"
+  },
+  "public/images/logo/kyros.png": {
+    "file": "assets/kyros-DolxIeal.png",
+    "src": "public/images/logo/kyros.png"
+  },
+  "public/images/logo/logo_ashrae.png": {
+    "file": "assets/logo_ashrae-DpzvlfuB.png",
+    "src": "public/images/logo/logo_ashrae.png"
+  },
+  "public/images/logo/logo_lmp.png": {
+    "file": "assets/logo_lmp-xK52WMGk.png",
+    "src": "public/images/lmp_networks.png"
+  },
+  "public/images/logo/phylax.png": {
+    "file": "assets/phylax-BcAuYbT9.png",
+    "src": "public/images/logo/phylax.png"
+  },
+  "public/images/logo/red-dots.png": {
+    "file": "assets/red-dots-BDnCvfPR.png",
+    "src": "public/images/logo/red-dots.png"
+  },
+  "public/images/logo/rit.png": {
+    "file": "assets/rit-DodYYKxS.png",
+    "src": "public/images/logo/rit.png"
+  },
+  "public/images/logo/savvy.png": {
+    "file": "assets/savvy-BlFqFFaH.png",
+    "src": "public/images/logo/savvy.png"
+  },
+  "public/images/logo/volts.png": {
+    "file": "assets/volts-iUOLSz1O.png",
+    "src": "public/images/logo/volts.png"
+  },
+  "public/images/logo_lmp.png": {
+    "file": "assets/logo_lmp-C5KtdTiF.png",
+    "src": "public/images/logo_lmp.png"
+  },
+  "public/images/network/kementrianRepublikIndonesia.png": {
+    "file": "assets/kementrianRepublikIndonesia-DLMW87Bu.png",
+    "src": "public/images/network/kementrianRepublikIndonesia.png"
+  },
+  "public/images/network/tkdn1.webp": {
+    "file": "assets/tkdn1-ChECug6m.webp",
+    "src": "public/images/network/tkdn1.webp"
+  },
+  "public/images/network/tkdn2.webp": {
+    "file": "assets/tkdn2-CqRkf2w9.webp",
+    "src": "public/images/network/tkdn2.webp"
+  },
+  "public/images/network/tkdn3.webp": {
+    "file": "assets/tkdn3-bRwRjrye.webp",
+    "src": "public/images/network/tkdn3.webp"
+  },
+  "public/images/network/tkdndetail1.webp": {
+    "file": "assets/tkdndetail1-BCJ2L6zi.webp",
+    "src": "public/images/network/tkdndetail1.webp"
+  },
+  "public/images/network/tkdndetail2.webp": {
+    "file": "assets/tkdndetail2-CRajZgsV.webp",
+    "src": "public/images/network/tkdndetail2.webp"
+  },
+  "public/images/nex-t/health.webp": {
+    "file": "assets/health-LKXpHP-l.webp",
+    "src": "public/images/nex-t/health.webp"
+  },
+  "public/images/nex-t/manufacturing.webp": {
+    "file": "assets/manufacturing-BSQwYing.webp",
+    "src": "public/images/nex-t/manufacturing.webp"
+  },
+  "public/images/nex-t/military.webp": {
+    "file": "assets/military-19OJ4gIU.webp",
+    "src": "public/images/nex-t/military.webp"
+  },
+  "public/images/nex-t/mining.webp": {
+    "file": "assets/mining-DQxzpHEc.webp",
+    "src": "public/images/nex-t/mining.webp"
+  },
+  "public/images/nex-t/oil.webp": {
+    "file": "assets/oil-lh5DpKw2.webp",
+    "src": "public/images/nex-t/oil.webp"
+  },
+  "public/images/nex-t/telecommunication.webp": {
+    "file": "assets/telecommunication-DK8A8lrY.webp",
+    "src": "public/images/nex-t/telecommunication.webp"
+  },
+  "public/images/phylax/controller.png": {
+    "file": "assets/controller-Cz36kjLV.png",
+    "src": "public/images/phylax/controller.png"
+  },
+  "public/images/phylax/rack-kabinet.png": {
+    "file": "assets/rack-kabinet-Cg_qZH7A.png",
+    "src": "public/images/phylax/rack-kabinet.png"
+  },
+  "public/images/polymer/tkdn1.webp": {
+    "file": "assets/tkdn1-DW7yUbnH.webp",
+    "src": "public/images/polymer/tkdn1.webp"
+  },
+  "public/images/purpose-section-image.jpeg": {
+    "file": "assets/purpose-section-image-DSB01p0O.jpeg",
+    "src": "public/images/purpose-section-image.jpeg"
+  },
+  "public/images/research&development/research&development.webp": {
+    "file": "assets/research_development-DineZy_K.webp",
+    "src": "public/images/research&development/research&development.webp"
+  },
+  "public/images/research&development/research&developmentlanding.webp": {
+    "file": "assets/research_developmentlanding-C7OtpJSE.webp",
+    "src": "public/images/research&development/research&developmentlanding.webp"
+  },
+  "public/images/support/brain.png": {
+    "file": "assets/brain-DI21MfGn.png",
+    "src": "public/images/support/brain.png"
+  },
+  "public/images/support/design.png": {
+    "file": "assets/design-paeTIDD_.png",
+    "src": "public/images/support/design.png"
+  },
+  "public/images/testimoni/testimoni.webp": {
+    "file": "assets/testimoni-DvBU8AR2.webp",
+    "src": "public/images/testimoni/testimoni.webp"
+  },
+  "public/images/thermal-risk-1.png": {
+    "file": "assets/thermal-risk-1-BmptQPnv.png",
+    "src": "public/images/thermal-risk-1.png"
+  },
+  "public/images/thermal-risk-2.png": {
+    "file": "assets/thermal-risk-2-Dxo6kjrM.png",
+    "src": "public/images/thermal-risk-2.png"
+  },
+  "public/images/volts/current.webp": {
+    "file": "assets/current-oDA4JJjJ.webp",
+    "src": "public/images/volts/current.webp"
+  },
+  "public/images/volts/dashboard.webp": {
+    "file": "assets/dashboard-B1L0MOKG.webp",
+    "src": "public/images/volts/dashboard.webp"
+  },
+  "public/images/volts/energy.webp": {
+    "file": "assets/energy-DClmfhkE.webp",
+    "src": "public/images/volts/energy.webp"
+  },
+  "public/images/volts/frequency.webp": {
+    "file": "assets/frequency-DLO_2MXh.webp",
+    "src": "public/images/volts/frequency.webp"
+  },
+  "public/images/volts/ground.webp": {
+    "file": "assets/ground-DTr7YK-b.webp",
+    "src": "public/images/volts/ground.webp"
+  },
+  "public/images/volts/high.png": {
+    "file": "assets/high-CdBBngsa.png",
+    "src": "public/images/volts/high.png"
+  },
+  "public/images/volts/low.png": {
+    "file": "assets/low-ClUImGKE.png",
+    "src": "public/images/volts/low.png"
+  },
+  "public/images/volts/middle.png": {
+    "file": "assets/middle-qc4OvLbG.png",
+    "src": "public/images/volts/middle.png"
+  },
+  "public/images/volts/powerfactor.webp": {
+    "file": "assets/powerfactor-CAFotPZt.webp",
+    "src": "public/images/volts/powerfactor.webp"
+  },
+  "public/images/volts/savy-furniture.png": {
+    "file": "assets/savy-furniture-DXnbUMAy.png",
+    "src": "public/images/volts/savy-furniture.png"
+  },
+  "public/images/volts/savy-product.png": {
+    "file": "assets/savy-product-zoA8BR1v.png",
+    "src": "public/images/volts/savy-product.png"
+  },
+  "public/images/volts/thdi.webp": {
+    "file": "assets/thdi-C4fwCprc.webp",
+    "src": "public/images/volts/thdi.webp"
+  },
+  "public/images/volts/thdv.webp": {
+    "file": "assets/thdv-CnpgVIWk.webp",
+    "src": "public/images/volts/thdv.webp"
+  },
+  "public/images/volts/voltage.webp": {
+    "file": "assets/voltage-ChatlPNh.webp",
+    "src": "public/images/volts/voltage.webp"
+  },
+  "public/images/xpedite-platform.png": {
+    "file": "assets/xpedite-platform-miQ4UTA-.png",
+    "src": "public/images/xpedite-platform.png"
+  },
+  "resources/js/app.jsx": {
+    "file": "assets/app-BiLZf90D.js",
+    "name": "app",
+    "src": "resources/js/app.jsx",
+    "isEntry": true,
+    "css": [
+      "assets/app-91tOE5ph.css"
+    ],
+    "assets": [
+      "assets/ic-atom-BJhlq5Pq.png",
+      "assets/erlangga-t2AWgpaj.png",
+      "assets/teguh-8QS8l2W2.png",
+      "assets/widjatmoko-DPKCRDPI.png",
+      "assets/logo_lmp-xK52WMGk.png",
+      "assets/edge-dc-Dzxy5GO6.png",
+      "assets/edge-x-BlgSNx_9.png",
+      "assets/kyros-mirae-CWt0UKsN.png",
+      "assets/kyros-DolxIeal.png",
+      "assets/phylax-BcAuYbT9.png",
+      "assets/savvy-BlFqFFaH.png",
+      "assets/volts-iUOLSz1O.png",
+      "assets/research_developmentlanding-C7OtpJSE.webp",
+      "assets/testimoni-DvBU8AR2.webp",
+      "assets/logo_lmp-C5KtdTiF.png",
+      "assets/csr-1-CCLUHY1g.jpeg",
+      "assets/csr-2-w-rGsoRU.jpeg",
+      "assets/csr-3-D5yfQept.jpeg",
+      "assets/awards1-DsiwiXxK.png",
+      "assets/awards2-DELXdPf0.png",
+      "assets/awards3-BdReAu0l.png",
+      "assets/awards4-ini2_06I.png",
+      "assets/awards5-C1JSh93g.png",
+      "assets/awards6-NTORl9-u.png",
+      "assets/awards7-BF8mMRiR.png",
+      "assets/dcim-rack-server-CA7QRd1H.png",
+      "assets/dcim1-BjjdV6qy.jpeg",
+      "assets/dcim2-Wqbwf9PI.jpeg",
+      "assets/dcim3-DOrAueoi.jpeg",
+      "assets/dcim4-BitHfl-J.jpeg",
+      "assets/xpedite-platform-miQ4UTA-.png",
+      "assets/rit-DodYYKxS.png",
+      "assets/containment-C9lcoiV0.png",
+      "assets/containment2-Ckc4cOe5.png",
+      "assets/containment3-CEHWiAPZ.png",
+      "assets/tkdn1-D0O_uVKD.webp",
+      "assets/tkdndetail1-8kCEi_F2.webp",
+      "assets/tkdn2-NzRncINO.webp",
+      "assets/tkdn3-DZ4VLlyP.webp",
+      "assets/tkdn4-BQqhaU9v.webp",
+      "assets/tkdn5-CBXD_Ozs.webp",
+      "assets/cert-tia2-DtKrYVjv.png",
+      "assets/cert-epi-tMLNzUSo.png",
+      "assets/ic-tcm-DcVVtDj2.png",
+      "assets/ic-trust-DCjjNNVB.png",
+      "assets/ic-gpk-DqIt45qd.png",
+      "assets/ic-npr-VkJBZqNp.png",
+      "assets/ic-itm-D7l9RAYs.png",
+      "assets/ic-banpu-CcS3CR4d.png",
+      "assets/ic-psn-_KmZb7u3.png",
+      "assets/ic-freeport-D4oQ0Uck.png",
+      "assets/ic-indosat-Wg8eJJ--.png",
+      "assets/ic-pegadaian-xBS3KaPv.png",
+      "assets/ic-sig-Drq9k0kl.png",
+      "assets/ic-telkomakses-DhSyngMt.png",
+      "assets/ic-telkomsigma-CdD_BYpc.png",
+      "assets/ic-wir-BGHyB8-D.png",
+      "assets/ic-keuangan-CVKVsKOh.png",
+      "assets/ic-kominfo-DJ3hTM-K.png",
+      "assets/ic-pertanian-DY0Han0b.png",
+      "assets/ic-bjb-Bntf51f1.png",
+      "assets/ic-bri-mg-P6mHM.png",
+      "assets/ic-bukopin-Co7AoTFf.png",
+      "assets/ic-garuda-D51Ip2vP.png",
+      "assets/ic-len-B0eaQI2M.png",
+      "assets/ic-marga-D7Y6WvQo.png",
+      "assets/ic-peruri-C230jwFw.png",
+      "assets/ic-telkomsel-CVGNjx87.png",
+      "assets/purpose-section-image-DSB01p0O.jpeg",
+      "assets/feature-section-image-GpY93wSM.png",
+      "assets/csr-CMk63dW_.png",
+      "assets/digital-twin-BxjZL7FK.png",
+      "assets/5tier-digital-twin-CZFVY14Y.jpg",
+      "assets/dc-verse-1-BQJPv6F2.png",
+      "assets/dc-verse-2-DN08IHFO.png",
+      "assets/dc-verse-3-A7C88Cex.png",
+      "assets/dc-verse-4-BZs17AXz.png",
+      "assets/chiller-plant-DhJRz5E_.png",
+      "assets/data-hall-COVKH0NK.png",
+      "assets/thermal-risk-1-BmptQPnv.png",
+      "assets/thermal-risk-2-Dxo6kjrM.png",
+      "assets/bdx-DCTd21F_.png",
+      "assets/equinix-DArWQ0Qh.png",
+      "assets/iron-montain-gP1mu-db.png",
+      "assets/red-dots-BDnCvfPR.png",
+      "assets/kementrianRepublikIndonesia-DLMW87Bu.png",
+      "assets/ic-pre-order-CuXs4xtb.png",
+      "assets/ic-production-BKEWRxEr.png",
+      "assets/ic-quality-control-aYyzjCjB.png",
+      "assets/ic-testing-BRqyquZw.png",
+      "assets/ic-delivery-CjJ4KKeA.png",
+      "assets/tkdn1-ChECug6m.webp",
+      "assets/tkdndetail1-BCJ2L6zi.webp",
+      "assets/tkdn2-CqRkf2w9.webp",
+      "assets/tkdndetail2-CRajZgsV.webp",
+      "assets/tkdn3-bRwRjrye.webp",
+      "assets/oil-lh5DpKw2.webp",
+      "assets/health-LKXpHP-l.webp",
+      "assets/manufacturing-BSQwYing.webp",
+      "assets/military-19OJ4gIU.webp",
+      "assets/mining-DQxzpHEc.webp",
+      "assets/telecommunication-DK8A8lrY.webp",
+      "assets/lmp_pac1-6LXcJ6Sh.png",
+      "assets/lmp_pac2-BuTlZ1GK.png",
+      "assets/logo_ashrae-DpzvlfuB.png",
+      "assets/rack-kabinet-Cg_qZH7A.png",
+      "assets/controller-Cz36kjLV.png",
+      "assets/tkdn1-DW7yUbnH.webp",
+      "assets/research_development-DineZy_K.webp",
+      "assets/connectivity-H2mITKEQ.png",
+      "assets/designengineering-Co2GPjOE.jpeg",
+      "assets/hvac-tx8sPcFr.png",
+      "assets/brain-DI21MfGn.png",
+      "assets/design-paeTIDD_.png",
+      "assets/savy-furniture-DXnbUMAy.png",
+      "assets/savy-product-zoA8BR1v.png",
+      "assets/low-ClUImGKE.png",
+      "assets/middle-qc4OvLbG.png",
+      "assets/high-CdBBngsa.png",
+      "assets/dashboard-B1L0MOKG.webp",
+      "assets/voltage-ChatlPNh.webp",
+      "assets/current-oDA4JJjJ.webp",
+      "assets/ground-DTr7YK-b.webp",
+      "assets/frequency-DLO_2MXh.webp",
+      "assets/energy-DClmfhkE.webp",
+      "assets/powerfactor-CAFotPZt.webp",
+      "assets/thdv-CnpgVIWk.webp",
+      "assets/thdi-C4fwCprc.webp"
+    ]
+  }
+}
