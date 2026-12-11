@@ -4,7 +4,6 @@ import { ChevronUp } from "lucide-react";
 import CertificateIsoSection from "@/Components/Home/CertificateIsoSection";
 import CertificateSection from "@/Components/Home/CertificateSection";
 import CompanyLogo from "@/Components/Home/CompanyLogo";
-import GroupSection from "@/Components/Home/GroupSection";
 import Navbar from "@/Components/Common/Navbar";
 import PurposeSection from "@/Components/PurposeSection";
 import Footer from "@/Components/Common/Footer";
@@ -33,7 +32,6 @@ const Home = ({ images }) => {
                 </div>
                 {images.length > 0 && <ImageSlider images={images} />}
                 <PurposeSection />
-                <GroupSection />
                 <CSRSection />
                 <CertificateIsoSection />
                 <FeaturesSection />
