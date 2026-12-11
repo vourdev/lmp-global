@@ -1,4 +1,4 @@
-name: 🚀 Deploy website on push
+name: 🚀 Build & Deploy Branch
 
 on:
   push:
@@ -6,69 +6,53 @@ on:
       - main
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   web-deploy:
-    name: 🎉 Deploy
+    name: 🎉 Build & Publish deploy branch
     runs-on: ubuntu-latest
 
     steps:
-    # 1. Get the latest code from the repository
-    - name: 🚚 Get latest code
-      uses: actions/checkout@v4
+      - name: 🚚 Get latest code
+        uses: actions/checkout@v4
 
-    # 2. Set up Node.js for React frontend
-    - name: Use Node.js 23.6.0
-      uses: actions/setup-node@v4
-      with:
-        node-version: '23.6.0'
+      - name: Use Node.js 22.x
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
 
-    # 3. Cache Node.js dependencies
-    - name: Cache Node.js dependencies
-      uses: actions/cache@v4
-      with:
-        path: ~/.npm
-        key: ${{ runner.os }}-npm-${{ hashFiles('**/package-lock.json') }}
-        restore-keys: |
-          ${{ runner.os }}-npm-
+      - name: 🔨 Build React Project
+        run: |
+          npm ci
+          npm run build
 
-    # 4. Build the React.js Project (for production)
-    - name: 🔨 Build React Project
-      run: |
-        npm install
-        npm run build   # Use 'npm run build' for production
+      - name: Install PHP and Composer
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          tools: composer
 
-    # 5. Set up PHP and Composer for Laravel backend
-    - name: Install PHP and Composer
-      uses: shivammathur/setup-php@v2
-      with:
-        php-version: '8.2'
-        tools: 'composer'
+      - name: Cache Composer dependencies
+        uses: actions/cache@v4
+        with:
+          path: ~/.composer/cache
+          key: ${{ runner.os }}-composer-${{ hashFiles('**/composer.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-composer-
 
-    # 6. Cache Composer dependencies
-    - name: Cache Composer dependencies
-      uses: actions/cache@v4
-      with:
-        path: ~/.composer/cache
-        key: ${{ runner.os }}-composer-${{ hashFiles('**/composer.lock') }}
-        restore-keys: |
-          ${{ runner.os }}-composer-
+      - name: Install PHP dependencies
+        run: composer install --no-dev --optimize-autoloader --no-interaction
 
-    # 7. Install Laravel dependencies
-    - name: Install PHP dependencies
-      run: composer install --no-dev --optimize-autoloader --no-interaction
-
-    # 8. Sync the files to your FTP server
-    - name: 📂 Sync files
-      uses: SamKirkland/FTP-Deploy-Action@v4.3.5
-      with:
-        server: ${{ secrets.SERVER }}
-        username: ${{ secrets.USERNAME }}
-        password: ${{ secrets.PASSWORD }}
-        timeout: 200000
-        exclude: |
-          **/.git*
-          **/.git*/**
-          **/.env
-          **/.env.*
-          **/storage/**
-          **/node_modules/**
+      - name: 📦 Publish built artifacts to deploy branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan deploy-temp
+          rm -rf node_modules .env .env.* storage/logs/*.log
+          git add -A
+          git add -f public/build vendor
+          git commit -m "deploy: build from ${{ github.sha }}"
+          git push origin HEAD:refs/heads/deploy --force
